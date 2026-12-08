@@ -1,5 +1,7 @@
 # PcapLens
 
+> **Guide & Preview:** [amarnl.github.io/guides/pcaplens.html](https://amarnl.github.io/guides/pcaplens.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 Working CLI (Pure Python 3.12 stdlib, zero external dependencies)
 
 Pure-Python `.pcap` and `.pcapng` triage tool for IoT and local network captures. Parses capture headers and Ethernet/IPv4/TCP/UDP frames without `tshark` to summarize DNS/mDNS queries, cleartext HTTP, TLS SNI hostnames, MQTT events, and UPnP/SSDP traffic.
